@@ -82,8 +82,6 @@ string input(string prompt) {
     return value;
 }
 
-
-
 float areaCircle(double radius) {
     // Function to calculate the area of a circle given its radius
     // task 2 Calculate the area of the circle using the formula PI * radius * radius
