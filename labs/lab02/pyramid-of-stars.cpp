@@ -30,8 +30,6 @@ int main() {
         cout << endl;
     }
 
-
-
     /* algorithms:
         1. Loop through each row from 1 to the number of rows.
         2. For each row, print spaces before the asterisks. 
@@ -39,8 +37,6 @@ int main() {
         3. Print the asterisks for the current row. The number of asterisks is 2 * current row number - 1.
         4. Move to the next line after printing each row.
     */
-  
-    
 
   return 0;
 }
